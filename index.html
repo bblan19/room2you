@@ -6,7 +6,6 @@
     <title>room2you - Tìm Phòng Trọ Quận Bình Thạnh</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" />
     <style>
-        /* --- CSS GỐC (GIỮ NGUYÊN) --- */
         * {
             margin: 0;
             padding: 0;
@@ -31,7 +30,7 @@
             color: #e67e50;
             font-size: 28px;
             font-weight: bold;
-            white-space: nowrap; /* Giữ logo không bị xuống dòng */
+            white-space: nowrap; 
         }
 
         .location-badge {
@@ -413,11 +412,10 @@
             font-weight: 600;
         }
 
-        /* --- CSS CHO MOBILE (RESPONSIVE) --- */
-        /* Áp dụng khi màn hình nhỏ hơn 768px (Tablet & Mobile) */
+      
         @media (max-width: 768px) {
             .header {
-                flex-direction: column; /* Xếp dọc header */
+                flex-direction: column;
                 padding: 15px;
                 gap: 15px;
             }
@@ -428,7 +426,7 @@
             }
 
             .location-badge {
-                display: none; /* Ẩn bớt định vị trên mobile cho gọn */
+                display: none; 
             }
 
             .search-box {
@@ -438,7 +436,7 @@
 
             .header-actions {
                 width: 100%;
-                justify-content: space-between; /* Căn đều nút */
+                justify-content: space-between; 
                 flex-wrap: wrap;
                 margin-left: 0;
             }
@@ -455,7 +453,7 @@
 
             .tabs {
                 padding: 0 15px;
-                overflow-x: auto; /* Cho phép cuộn ngang tab */
+                overflow-x: auto;
                 white-space: nowrap;
             }
 
@@ -467,7 +465,7 @@
             .filter-btn {
                 padding: 8px 15px;
                 font-size: 13px;
-                flex-grow: 1; /* Nút giãn đều */
+                flex-grow: 1; 
                 text-align: center;
             }
 
@@ -476,25 +474,25 @@
             }
 
             .filter-panel > div {
-                grid-template-columns: 1fr !important; /* Panel lọc thành 1 cột */
+                grid-template-columns: 1fr !important; 
             }
 
             .content-wrapper {
-                grid-template-columns: 1fr; /* Chuyển layout chính thành 1 cột */
+                grid-template-columns: 1fr; 
                 padding: 0 15px 40px;
             }
 
             .listings {
-                grid-template-columns: 1fr; /* Phòng trọ xếp 1 cột dọc */
+                grid-template-columns: 1fr; 
             }
 
             .sidebar {
-                position: static; /* Bỏ dính sidebar */
+                position: static; 
                 margin-top: 20px;
             }
 
             .slideshow {
-                height: 30vh !important; /* Giảm chiều cao banner */
+                height: 30vh !important; 
             }
         }
     </style>
@@ -1105,4 +1103,5 @@
         };
     </script>
 </body>
+
 </html>
